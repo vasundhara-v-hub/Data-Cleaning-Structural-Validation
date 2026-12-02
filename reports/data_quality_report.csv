@@ -1,1 +1,7 @@
-
+Validation,Count
+Total Records,20
+Missing Values,3
+Duplicate Records,0
+Invalid Emails,1
+Invalid Ages,0
+Negative Purchase Amounts,0
