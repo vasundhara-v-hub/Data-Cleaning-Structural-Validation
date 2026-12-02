@@ -1,1 +1,21 @@
-Customer_ID,Name,Email,Age,City,Registration_Date,Purchase_Amount
+Customer_ID,Name,Email,Age,Gender,Phone,City,Registration_Date,Purchase_Amount
+C101,Arun Kumar,arun@gmail.com,22,Male,9876543210,Chennai,2026-01-10,2500
+C102,PRIYA SHARMA,PRIYA@GMAIL.COM,25,Female,9876543211,chennai,10/02/2026,3500
+C103,Karthik Reddy,karthik@gmail.com,,Male,9876543212,Coimbatore,2026/03/15,4200
+C104,Meena Iyer,meena@gmail.com,28,Female,,BENGALURU,15-04-2026,5000
+C105,Rahul Patel,invalid-email,35,Male,9876543214,Mumbai,2026-05-20,6000
+C106,Divya Nair,divya@gmail.com,24,Female,9876543215,Chennai,2026-06-11,
+C107,Arun Kumar,arun@gmail.com,22,Male,9876543210,Chennai,2026-01-10,2500
+C108,Sanjay Rao,sanjay@gmail.com,150,Male,9876543217,Hyderabad,2026-07-12,7500
+C109,Sneha Das,sneha@gmail.com,27,Female,9876543218,coimbatore,2026-08-15,8200
+C110,Vikram Singh,,31,Male,9876543219,Delhi,2026-09-10,9000
+C111,  Kavya Menon  ,kavya@gmail.com,26,Female,9876543220,KOCHI,2026-10-05,4500
+C112,Ravi Kumar,ravi@gmail.com,-5,Male,9876543221,Pune,2026-11-12,3000
+C113,Aishwarya Rao,aishwarya@gmail.com,23,Female,9876543222,Jaipur,2026-12-01,-500
+C114,Deepak Gupta,deepak@gmail.com,29,Male,9876543223,Chennai,01/12/2026,12000
+C115,Nithin Pillai,nithin@gmail.com,32,Male,9876543224,mumbai,2026-12-15,5500
+C116,Ananya Iyer,ananya@gmail.com,24,Female,9876543225,Bengaluru,2026-12-20,7000
+C117,Meena Iyer,meena@gmail.com,28,Female,,BENGALURU,15-04-2026,5000
+C118,Rahul Sharma,rahul@gmail.com,27,Male,9876543227,Delhi,2026-11-25,6500
+C119,Priya Kumar,priya.kumar@gmail.com,26,Female,9876543228,Chennai,2026-11-30,4000
+C120,Karthik Rao,karthik.rao@gmail.com,21,Male,9876543229,Coimbatore,2026-12-02,2500
